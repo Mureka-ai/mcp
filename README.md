@@ -20,14 +20,19 @@
 
 ## Overview
 
-The **Mureka Remote MCP Server** connects AI assistants and coding agents—including **ChatGPT**, **Claude**, **Claude Code**, **Codex**, **VS Code / GitHub Copilot**, **Cursor**, and **Gemini**—directly to your Mureka account over **Streamable HTTP** with **OAuth 2.1**.
+This repository is the **canonical home of the official Mureka MCP Server** (`ai.mureka/mureka`).
 
-- **Endpoint**: `https://mcp.mureka.ai/mcp`
+Connect AI assistants and coding agents—including **ChatGPT**, **Claude**, **Claude Code**, **Codex**, **VS Code / GitHub Copilot**, **Cursor**, and **Gemini**—directly to your Mureka account over **Streamable HTTP** with **OAuth 2.1**.
+
+> [!IMPORTANT]
+> **Hosted Remote Server Only — No Local Install, No API Key Required**
+> - Always connect directly to **`https://mcp.mureka.ai/mcp`** using **Streamable HTTP** and **OAuth 2.1**.
+> - **Do not** install legacy local packages (such as `uvx mureka-mcp`) and **do not** configure `MUREKA_API_KEY`. The hosted remote server supersedes legacy local API-key wrappers with zero local dependencies, automatic OAuth sign-in, and all **30 official tools** (Music, Remix, Stems, Voice Characters, Audio Analysis, and Music Video creation).
+
+- **Official Endpoint**: `https://mcp.mureka.ai/mcp`
 - **Transport**: Streamable HTTP (`streamable-http`)
-- **Authentication**: OAuth 2.1 with PKCE & Dynamic Client Registration (no API keys to copy or manage)
-- **Registry ID**: `ai.mureka/mureka`
-
-> Looking for the legacy local Python `uvx` package that uses `MUREKA_API_KEY`? See [Mureka-ai/mureka-mcp](https://github.com/Mureka-ai/mureka-mcp).
+- **Authentication**: OAuth 2.1 with PKCE & Dynamic Client Registration (sign in with your Mureka account)
+- **Official Registry ID**: `ai.mureka/mureka`
 
 ---
 
